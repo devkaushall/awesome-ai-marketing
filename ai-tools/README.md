@@ -10,7 +10,7 @@ A categorized list of top-tier AI tools optimized for Digital Marketing, SEO, an
 | **Content & Copywriting** | Jasper, ChatGPT, Claude | Ad Copies, Landing Pages, SEO Blogs |
 | **Visual Design** | Midjourney, Flux, Ideogram | Luxury Mockups, Branding, Posters |
 | **Image Enhancement** | Magnific AI, Recraft | Upscaling, Relighting, Product Photos |
-| **Video Production** | Runway, Veo, Luma, Kling | Cinematic Ads, Social Motion |
+| **Video Production** | Runway, Veo, Luma, Kling, [ImagineClip](https://imagineclip.com/ai-text-to-video) | Cinematic Ads, Social Motion |
 | **Frontend & Automation** | Codex, Claude, n8n, Zapier | Web Funnels, Automation Scripts |
 
 ---
