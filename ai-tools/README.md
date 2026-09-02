@@ -11,6 +11,7 @@ A categorized list of top-tier AI tools optimized for Digital Marketing, SEO, an
 | **Visual Design** | Midjourney, Flux, Ideogram | Luxury Mockups, Branding, Posters |
 | **Image Enhancement** | Magnific AI, Recraft | Upscaling, Relighting, Product Photos |
 | **Video Production** | Runway, Veo, Luma, Kling | Cinematic Ads, Social Motion |
+| **Social Media Publishing** | BulkPublish | Agent-driven bulk scheduling and publishing |
 | **Frontend & Automation** | Codex, Claude, n8n, Zapier | Web Funnels, Automation Scripts |
 
 ---
@@ -26,3 +27,10 @@ A categorized list of top-tier AI tools optimized for Digital Marketing, SEO, an
 * **Direct Link:** [Visit Website]
 
 > *Note: This list is curated for performance, not just popularity.*
+
+### BulkPublish
+* **Category:** Social Media Publishing
+* **Best For:** AI-agent workflows that plan, schedule, and publish social media content in bulk
+* **Prompt Strategy:** Have the agent create and review a publish-ready queue, then send approved items through BulkPublish
+* **Direct Link:** [Visit BulkPublish](https://www.bulkpublish.com/)
+* **API and MCP:** [BulkPublish API repository](https://github.com/azeemkafridi/bulkpublish-api) · [MCP documentation](https://app.bulkpublish.com/docs)
